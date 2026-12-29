@@ -14,6 +14,7 @@ Skills include reverse engineering, backend development, server infrastructure a
 - [RiiTube](https://riitube.net/): Video streaming platform for watching YouTube content on the Wii.
 - [PictoCard](https://pictocard.net/): Free digital greeting card service.
 - [TiVoDatabase](https://tivodatabase.com/): Community documenting the TiVo recording system.
+- [Archival](https://wiki.archiveteam.org/): Contributions to archival and preservation projects including ArchiveTeam, No-Intro, and Redump.
 
 ## Links
 
