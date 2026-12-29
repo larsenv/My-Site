@@ -9,6 +9,7 @@
     src: url('/css/RodinNTLGPro-DB-Extended.woff2') format('woff2'),
          url('/css/RodinNTLGPro-DB-Extended.woff') format('woff');
     font-weight: 400;
+    font-display: swap;
 }
 
 @font-face {
@@ -16,6 +17,7 @@
     src: url('/css/RodinNTLGPro-B-Extended.woff2') format('woff2'),
          url('/css/RodinNTLGPro-B-Extended.woff') format('woff');
     font-weight: 700;
+    font-display: swap;
 }
 
 :root {
@@ -28,7 +30,7 @@
   --accent: #3fb8e0;
   --accent-soft: rgba(63, 184, 224, 0.12);
   --border: #35353c;
-  --btn-text: #ffffff;
+  --btn-text: #101418;
 }
 
 @media (prefers-color-scheme: light) {
@@ -111,6 +113,15 @@ p {
 .collection.with-header .collection-header {
   background-color: var(--card-bg);
   border-bottom: 1px solid var(--border);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 /* Layout */

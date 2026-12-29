@@ -1,0 +1,21 @@
+# Larsen Vallecillo (Larsenv)
+
+> Self-taught software developer, co-founder of RiiConnect24, and creator of Wii related preservation and community projects.
+
+Skills include reverse engineering, backend development, server infrastructure and archiving. Led RiiConnect24 for eight and a half years before passing it on to WiiLink in December 2023.
+
+## Projects
+
+- [RiiConnect24](https://wiilink.ca/): Revival of the Wii's discontinued network channels, now carried forward by WiiLink.
+- [GameTDB](https://gametdb.com/): Database of game information and cover art for Nintendo platforms.
+- [Discross](https://discross.net/): Bridges Discord to older hardware and legacy browsers.
+- [The Wii House](https://thewiihouse.com/): YouTube channel and project focused on Wii content.
+- [PokéWii](https://pokewii.net/): Fan translation team producing English patches for Japanese WiiWare Pokémon games.
+- [RiiTube](https://riitube.net/): Video streaming platform for watching YouTube content on the Wii.
+- [PictoCard](https://pictocard.net/): Free digital greeting card service.
+- [TiVoDatabase](https://tivodatabase.com/): Community documenting the TiVo recording system.
+
+## Links
+
+- [Website](https://larsenv.xyz/): biography and contact details
+- [GitHub](https://github.com/larsenv)

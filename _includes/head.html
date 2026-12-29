@@ -1,11 +1,10 @@
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0"/>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ page.title | default: "Larsenv - Larsen Vallecillo" }}</title>
 
-  <!-- Materialize CSS and JS -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@materializecss/materialize@2.3.1/dist/css/materialize.min.css">
-  <script src="https://cdn.jsdelivr.net/npm/@materializecss/materialize@2.3.1/dist/js/materialize.min.js"></script>
+  <!-- Materialize CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@materializecss/materialize@2.3.3/dist/css/materialize.min.css">
   <link href="/css/style.css" type="text/css" rel="stylesheet" media="screen,projection" />
 
   <meta name="google-site-verification" content="bQBMjw2o425qwS0TRdW_tx7Evx0Ql_yRWv4ACPa27k0" />
@@ -15,44 +14,171 @@
   <meta name="description" content="Larsen Vallecillo (Larsenv) is a self-taught software developer, co-founder of RiiConnect24, and the creator of several Wii related preservation and community projects.">
   <meta name="keywords" content="Larsenv, Larsen Vallecillo, RiiConnect24, WiiLink, GameTDB, software developer, Wii preservation">
   <meta name="author" content="Larsen Vallecillo">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://larsenv.xyz/">
+  {% if page.noindex %}
+  <meta name="robots" content="noindex">
+  {% else %}
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {% endif %}
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Larsenv">
+  <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://larsenv.xyz/">
   <meta property="og:title" content="Larsenv - Larsen Vallecillo">
   <meta property="og:description" content="Self-taught developer, co-founder of RiiConnect24, and creator of several Wii related preservation and community projects.">
   <meta property="og:image" content="https://larsenv.xyz/images/avatar.png">
+  <meta property="og:image:width" content="600">
+  <meta property="og:image:height" content="600">
+  <meta property="og:image:alt" content="Larsenv's avatar">
 
   <!-- Twitter -->
-  <meta property="twitter:card" content="summary_large_image">
-  <meta property="twitter:url" content="https://larsenv.xyz/">
-  <meta property="twitter:title" content="Larsenv - Larsen Vallecillo">
-  <meta property="twitter:description" content="Self-taught developer, co-founder of RiiConnect24, and creator of several Wii related preservation and community projects.">
-  <meta property="twitter:image" content="https://larsenv.xyz/images/avatar.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:url" content="https://larsenv.xyz/">
+  <meta name="twitter:title" content="Larsenv - Larsen Vallecillo">
+  <meta name="twitter:description" content="Self-taught developer, co-founder of RiiConnect24, and creator of several Wii related preservation and community projects.">
+  <meta name="twitter:image" content="https://larsenv.xyz/images/avatar.png">
 
+  {% if page.url == "/" %}
   <!-- JSON-LD for SEO -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Larsen Vallecillo",
-    "alternateName": "Larsenv",
-    "url": "https://larsenv.xyz/",
-    "image": "https://larsenv.xyz/images/avatar.png",
-    "sameAs": [
-      "https://github.com/larsenv",
-      "https://wiilink.ca/",
-      "https://gametdb.com/",
-      "https://discross.net/",
-      "https://riitube.net/"
-    ],
-    "jobTitle": "Software Developer",
-    "email": "larsenv293@gmail.com",
-    "knowsAbout": ["Reverse Engineering", "Python", "Software Preservation", "Wii Homebrew Development"]
-  }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://larsenv.xyz/#website",
+      "url": "https://larsenv.xyz/",
+      "name": "Larsenv",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://larsenv.xyz/#profile",
+      "url": "https://larsenv.xyz/",
+      "name": "Larsenv - Larsen Vallecillo",
+      "isPartOf": {
+        "@id": "https://larsenv.xyz/#website"
+      },
+      "mainEntity": {
+        "@id": "https://larsenv.xyz/#person"
+      },
+      "hasPart": {
+        "@id": "https://larsenv.xyz/#projects"
+      }
+    },
+    {
+      "@type": "Person",
+      "name": "Larsen Vallecillo",
+      "alternateName": "Larsenv",
+      "url": "https://larsenv.xyz/",
+      "image": "https://larsenv.xyz/images/avatar.png",
+      "sameAs": [
+        "https://github.com/larsenv"
+      ],
+      "jobTitle": "Software Developer",
+      "email": "larsenv293@gmail.com",
+      "knowsAbout": [
+        "Reverse Engineering",
+        "Python",
+        "Software Preservation",
+        "Wii Homebrew Development"
+      ],
+      "@id": "https://larsenv.xyz/#person",
+      "description": "Self-taught software developer, co-founder of RiiConnect24, and creator of Wii related preservation and community projects."
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://larsenv.xyz/#projects",
+      "name": "Projects",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "RiiConnect24",
+            "url": "https://wiilink.ca/",
+            "description": "Revival of the Wii's discontinued network channels, now carried forward by WiiLink."
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "GameTDB",
+            "url": "https://gametdb.com/",
+            "description": "Database of game information and cover art for Nintendo platforms."
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Discross",
+            "url": "https://discross.net/",
+            "description": "Bridges Discord to older hardware and legacy browsers."
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "The Wii House",
+            "url": "https://thewiihouse.com/",
+            "description": "YouTube channel and project focused on Wii content."
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "PokéWii",
+            "url": "https://pokewii.net/",
+            "description": "Fan translation team producing English patches for Japanese WiiWare Pokémon games."
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "RiiTube",
+            "url": "https://riitube.net/",
+            "description": "Video streaming platform for watching YouTube content on the Wii."
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "PictoCard",
+            "url": "https://pictocard.net/",
+            "description": "Free digital greeting card service."
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "TiVoDatabase",
+            "url": "https://tivodatabase.com/",
+            "description": "Community documenting the TiVo recording system."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
+  {% endif %}
 
   <!-- Favicons -->
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
